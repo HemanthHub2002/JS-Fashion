@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="JS Fashion - Elegant Mehndi Artistry and Perfect Saree Pleating for your special moments.">
+    <title>JS Fashion | Mehndi & Saree Pleating</title>
+    <!-- FontAwesome Library for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">JS Fashion</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#" class="btn-book" id="navBookBtn">Book Now</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+            <span class="hero-subtitle">Mehndi, Saree Styling & Kuchu</span>
+            <h1>Elegance in Every Detail</h1>
+            <p>Elevating your special moments with exquisite Mehndi designs, flawless Saree pleating, and stunning handmade Kuchu art.</p>
+            <div class="hero-buttons">
+                <a href="#gallery" class="btn-primary">Explore Work</a>
+                <button class="btn-secondary" id="heroBookBtn">Book Appointment</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container reveal">
+            <div class="section-title">
+                <h2>Our Expertise</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>At <strong style="font-family: 'Allura', cursive; font-size: 1.5rem; color: var(--primary-color);">JS Fashion</strong>, we believe every celebration deserves flawless beauty and grace. We specialize in intricate, personalized Mehndi designs that provide a dark, rich stain using 100% natural, organic henna powder.</p>
+                    <p>Understanding that styling goes beyond Henna, we also master the art of <strong>Saree Pleating, Draping, and Custom Kuchu (Tassels)</strong>. We expertly pre-pleat sarees and handcraft beautifully intricate Kuchu borders so you can look crisp, elegant, and perfectly styled for your grand occasions.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <h3>500+</h3>
+                        <p>Happy Brides</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>100%</h3>
+                        <p>Organic Henna</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery section bg-light" id="gallery">
+        <div class="container reveal">
+            <div class="section-title">
+                <h2>Our Masterpieces</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="traditional">Traditional</button>
+                <button class="filter-btn" data-filter="modern">Modern</button>
+                <button class="filter-btn" data-filter="bridal">Bridal</button>
+                <button class="filter-btn" data-filter="saree">Saree Pleating</button>
+                <button class="filter-btn" data-filter="kuchu">Saree Kuchu</button>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Mehndi Items -->
+                <div class="gallery-item" data-category="traditional">
+                    <img src="assets/mehndi_traditional.png" alt="Traditional Indian Mehndi Design">
+                    <div class="gallery-overlay">
+                        <h3>Traditional Art</h3>
+                        <p>Intricate peacock and floral motifs for grand celebrations.</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="modern">
+                    <img src="assets/mehndi_modern.png" alt="Modern Minimalist Mehndi Design">
+                    <div class="gallery-overlay">
+                        <h3>Modern Minimalist</h3>
+                        <p>Elegant, airy designs for contemporary style.</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="bridal">
+                    <img src="assets/mehndi_bridal.png" alt="Bridal Mehndi Design">
+                    <div class="gallery-overlay">
+                        <h3>Bridal Masterpiece</h3>
+                        <p>Detailed full-hand patterns capturing your wedding story.</p>
+                    </div>
+                </div>
+                <!-- User Requested Mehndi Images -->
+                <div class="gallery-item" data-category="traditional">
+                    <img src="assets/mehndi_user_1.png" alt="Detailed Traditional Mehndi">
+                    <div class="gallery-overlay">
+                        <h3>Bridal Harmony</h3>
+                        <p>Intricate matching patterns for both hands and arms.</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="modern">
+                    <img src="assets/mehndi_user_2.png" alt="Bold Floral Mehndi">
+                    <div class="gallery-overlay">
+                        <h3>Bold Elegance</h3>
+                        <p>Striking floral outlines with detailed precision.</p>
+                    </div>
+                </div>
+
+                <!-- Saree Pleating Items -->
+                <div class="gallery-item" data-category="saree">
+                    <img src="assets/saree_pleating_1.png" alt="Saree Pleating Detail">
+                    <div class="gallery-overlay">
+                        <h3>Perfect Box Pleats</h3>
+                        <p>Sharp, professional folding for a crisp ethnic look.</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="saree">
+                    <img src="assets/saree_pleating_2.png" alt="Saree Shoulder Draping">
+                    <div class="gallery-overlay">
+                        <h3>Shoulder Draping</h3>
+                        <p>Precision pin-ups for a flawless, elegant silhouette.</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="saree">
+                    <img src="assets/saree_pleating_3.png" alt="Saree Full Shot">
+                    <div class="gallery-overlay">
+                        <h3>Complete Draping</h3>
+                        <p>Complete saree styling for your special grand events.</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="saree">
+                    <img src="assets/saree_pleating_4.png" alt="Pre-pleated Saree Collection">
+                    <div class="gallery-overlay">
+                        <h3>Pre-pleating Service</h3>
+                        <p>Ready-to-wear pre-pleated sarees for quick styling.</p>
+                    </div>
+                </div>
+
+                <!-- Saree Kuchu Items -->
+                <div class="gallery-item" data-category="kuchu">
+                    <img src="assets/kuchu_1.png" alt="Handmade Saree Kuchu">
+                    <div class="gallery-overlay">
+                        <h3>Silk Tassel Art</h3>
+                        <p>Handcrafted silk thread tassels with gold beadwork.</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="kuchu">
+                    <img src="assets/kuchu_2.png" alt="Crochet Saree Kuchu">
+                    <div class="gallery-overlay">
+                        <h3>Traditional Crochet</h3>
+                        <p>Detailed crochet patterns woven into your saree pallu.</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="kuchu">
+                    <img src="assets/kuchu_3.png" alt="Heavy Beadwork Kuchu">
+                    <div class="gallery-overlay">
+                        <h3>Luxury Beadwork</h3>
+                        <p>Heavy, grand beaded tassels for a luxurious finish.</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="kuchu">
+                    <img src="assets/kuchu_4.png" alt="Pearl Drop Kuchu">
+                    <div class="gallery-overlay">
+                        <h3>Delicate Pearls</h3>
+                        <p>Soft silk tassels accented with elegant pearl drops.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Show More Wrapper -->
+            <div id="showMoreContainer" style="text-align: center; margin-top: 3.5rem; display: none;">
+                <button id="showMoreBtn" class="btn-primary" style="background: transparent; color: var(--primary-color); border: 2px solid var(--primary-color); box-shadow: none;">View All Designs</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+        <div class="container reveal">
+            <div class="section-title">
+                <h2>Our Services</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">✨</div>
+                    <h3>Bridal Mehndi</h3>
+                    <p>Bespoke bridal patterns ranging from traditional motifs to customized portrait designs. Includes pre-wedding consultation.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👗</div>
+                    <h3>Saree Pleating</h3>
+                    <p>Professional pre-pleating, box folding, and precision draping for perfect, crisp pleats on your special day.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">�</div>
+                    <h3>Party & Events</h3>
+                    <p>Perfect for sangeets, karwa chauth, Eid, and guest Mehndi. We offer hourly booking for large gatherings.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🧵</div>
+                    <h3>Saree Kuchu Art</h3>
+                    <p>Beautiful, handcrafted silk thread and beaded tassels woven perfectly into your saree pallu for a grand, luxurious finish.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container reveal">
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <h2>JS Fashion</h2>
+                    <p>Crafting beauty and elegance, one detail at a time.</p>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <span class="contact-label"> Name </span>
+                            <span class="contact-text"> Jeevitha </span>
+                        </li>
+                        <li>
+                            <span class="contact-label">Email</span>
+                            <a href="mailto:jeevitharajj06825@gmail.com" class="contact-text">jeevitharajj06825@gmail.com</a>
+                        </li>
+                        <li>
+                            <span class="contact-label">Phone</span>
+                            <a href="tel:+918618853831" class="contact-text">+91 8618853831</a>
+                        </li>
+                        <li>
+                            <span class="contact-label">Location</span>
+                            <span class="contact-text">Santrupthi Beluku Kakkyappa Layout Near Chowdeshwari Stores<br>Nagondanhalli Whitefield, Bangalore</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/js_fashion1304?igsh=MWNxYm9pN3M0bHNpaQ=="><i class="fa-brands fa-instagram" style="font-size: 1.2rem;"></i> Instagram</a>
+                        <a href="https://wa.me/qr/RBETV2KA3V2TI1"><i class="fa-brands fa-whatsapp" style="font-size: 1.2rem;"></i> Whatsapp</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 <span id="openAdminLogin" style="cursor: pointer;">JS Fashion</span>. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal-overlay" id="bookingModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">&times;</button>
+            <div class="modal-header">
+                <h2>Book Your Session</h2>
+                <p>Secure your spot for breathtaking Mehndi or Saree styling.</p>
+            </div>
+            <form id="bookingForm" class="booking-form" action="https://formspree.io/f/mreopojy" method="POST">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Jane Doe">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required placeholder="jane@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="date">Preferred Date</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="service">Service Type</label>
+                    <select id="service" name="service" required>
+                        <option value="" disabled selected>Select a Service</option>
+                        <option value="bridal">Bridal Mehndi</option>
+                        <option value="saree">Saree Pleating / Draping</option>
+                        <option value="both">Mehndi & Saree Styling</option>
+                        <option value="kuchu">Saree Kuchu / Tassels</option>
+                        <option value="party">Party & Guest Mehndi</option>
+                    </select>
+                </div>
+                <div class="form-group full-width">
+                    <label for="message">Additional Notes</label>
+                    <textarea id="message" name="message" rows="3" placeholder="Tell us more about your event..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Confirm Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toastMessage">
+        Appointment Request Sent Successfully! ✨
+    </div>
+
+    <!-- ADMIN SYSTEM INTEGRATION -->
+    <!-- 1. Floating Admin Dashboard Button -->
+    <button id="floatingAdminBtn" class="btn-primary" style="position: fixed; bottom: 30px; left: 30px; z-index: 1000; display: none; padding: 12px 24px; border-radius: 50px; box-shadow: 0 10px 25px rgba(0,0,0,0.4); font-size: 1rem; border: none; cursor: pointer;">
+        <i class="fa-solid fa-table" style="margin-right: 8px;"></i> Admin Dashboard
+    </button>
+
+    <!-- 2. Admin Login Modal -->
+    <div class="modal-overlay" id="adminLoginModal">
+        <div class="modal-content" style="max-width: 400px; text-align: center;">
+            <button class="modal-close" id="closeAdminLogin">&times;</button>
+            <div class="modal-header">
+                <h2 style="font-family: 'Allura', cursive; font-size: 3rem; color: var(--primary-color); margin-bottom:0;">JS Fashion</h2>
+                <p style="text-transform: uppercase; letter-spacing: 2px; font-size: 0.8rem;"><i class="fa-solid fa-lock" style="color: var(--secondary-color);"></i> Secure Admin Access</p>
+            </div>
+            <div id="adminLoginError" style="color: #D8000C; background-color: #FFD2D2; padding: 0.8rem; border-radius: 6px; display: none; margin-bottom: 1.5rem; font-weight: 500;"><i class="fa-solid fa-circle-exclamation"></i> Incorrect Credentials</div>
+            
+            <form id="adminLoginForm" class="booking-form">
+                <div class="form-group full-width" style="text-align: left;">
+                    <label>Username</label>
+                    <input type="text" id="adminUsername" required placeholder="Hint: admin">
+                </div>
+                <div class="form-group full-width" style="text-align: left;">
+                    <label>Password</label>
+                    <input type="password" id="adminPassword" required placeholder="Hint: password123">
+                </div>
+                <button type="submit" class="btn-submit" id="adminSubmitBtn" style="margin-top: 1rem;">Secure Login</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 3. Admin Dashboard Modal -->
+    <div class="modal-overlay" id="adminDashboardModal">
+        <div class="modal-content" style="max-width: 900px; width: 95%;">
+            <button class="modal-close" id="closeAdminDashboard">&times;</button>
+            <div class="modal-header" style="display:flex; justify-content:space-between; align-items:center; border-bottom: 2px solid #EAEAEA; padding-bottom: 1rem; margin-bottom: 1.5rem;">
+                <div style="text-align: left;">
+                    <h2 style="margin-bottom: 0.2rem;">Client Bookings</h2>
+                    <p style="text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1px; color: var(--text-light);">Admin Dashboard</p>
+                </div>
+                <div>
+                    <button id="toggleSettingsBtn" style="background: transparent; color: var(--primary-color); border: 2px solid #EAEAEA; border-radius: 6px; cursor: pointer; padding: 0.6rem 1rem; font-size: 0.9rem; margin-right: 0.5rem;"><i class="fa-solid fa-gear"></i> Settings</button>
+                    <button id="adminLogoutBtn" style="background: transparent; color: var(--primary-color); border: 2px solid #EAEAEA; border-radius: 6px; cursor: pointer; padding: 0.6rem 1.5rem; font-size: 0.9rem;">Logout <i class="fa-solid fa-right-from-bracket" style="margin-left: 5px;"></i></button>
+                </div>
+            </div>
+            
+            <div style="overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; text-align: left;">
+                    <thead style="background: #FAFAFA;">
+                        <tr>
+                            <th style="padding: 1rem; color: var(--primary-color);">Date</th>
+                            <th style="padding: 1rem; color: var(--primary-color);">Client Details</th>
+                            <th style="padding: 1rem; color: var(--primary-color);">Service</th>
+                            <th style="padding: 1rem; color: var(--primary-color);">Notes</th>
+                        </tr>
+                    </thead>
+                    <tbody id="dashboardTableBody">
+                    </tbody>
+                </table>
+                <div id="dashboardEmpty" style="text-align: center; padding: 4rem 2rem; color: var(--text-light); border: 2px dashed #EAEAEA; border-radius: 10px; margin-top: 2rem; display: none;">
+                    <i class="fa-solid fa-inbox" style="font-size: 2.5rem; margin-bottom: 1rem; color: var(--secondary-color);"></i>
+                    <p style="font-size: 1.1rem;">No client bookings received yet.</p>
+                </div>
+            </div>
+
+            <!-- Admin Settings Section -->
+            <div id="adminSettingsPanel" style="margin-top: 2rem; padding: 1.5rem; background: #FAFAFA; border: 1px solid #EAEAEA; border-radius: 8px; display: none; text-align: left;">
+                <h3 style="color: var(--primary-color); margin-bottom: 1rem; font-family: var(--font-heading);"><i class="fa-solid fa-gear"></i> Change Credentials</h3>
+                <form id="adminSettingsForm" class="booking-form" style="grid-template-columns: 1fr 1fr;">
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <label>New Username</label>
+                        <input type="text" id="newAdminUsername" required>
+                    </div>
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <label>New Password</label>
+                        <input type="text" id="newAdminPassword" required>
+                    </div>
+                    <div class="form-group full-width" style="margin-bottom: 0;">
+                        <button type="submit" class="btn-primary" style="padding: 0.8rem; font-size: 1rem; border: none; cursor: pointer; border-radius: 6px;">Save New Login</button>
+                    </div>
+                </form>
+                <div id="settingsSuccessMsg" style="color: #4F8A10; background-color: #DFF2BF; padding: 0.8rem; border-radius: 6px; display: none; margin-top: 1rem; font-weight: 500;">
+                    <i class="fa-solid fa-circle-check"></i> Credentials Updated!
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- JavaScript for Advanced Interactions -->
+    <script>
+        // 1. Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // 2. Mobile Menu Toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            hamburger.classList.toggle('toggle');
+        });
+
+        // Close menu when clicking a link on mobile
+        document.querySelectorAll('.nav-links li a').forEach(item => {
+            item.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                hamburger.classList.remove('toggle');
+            });
+        });
+
+        // 3. Scroll Reveal Animation (Intersection Observer)
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.15, rootMargin: "0px 0px -50px 0px" });
+        
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // 4. Booking Modal Logic
+        const modal = document.getElementById('bookingModal');
+        const openBtns = [document.getElementById('navBookBtn'), document.getElementById('heroBookBtn')];
+        const closeBtn = document.getElementById('closeModal');
+        const bookingForm = document.getElementById('bookingForm');
+        const toast = document.getElementById('toastMessage');
+
+        // Open modal
+        openBtns.forEach(btn => {
+            if(btn) {
+                btn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    modal.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                });
+            }
+        });
+
+        // Close modal
+        closeBtn.addEventListener('click', () => {
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        });
+
+        // Close on clicking outside the modal content
+        modal.addEventListener('click', (e) => {
+            if(e.target === modal) {
+                modal.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Handle form submission and notify via WhatsApp + Formspree
+        bookingForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Collect Form Data
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const date = document.getElementById('date').value;
+            const service = document.getElementById('service').value;
+            const message = document.getElementById('message').value;
+
+            // Prepare Formspree Submission (AJAX)
+            const formData = new FormData(bookingForm);
+            fetch(bookingForm.action, {
+                method: bookingForm.method,
+                body: formData,
+                headers: {
+                    'Accept': 'application/json'
+                }
+            }).catch(error => console.error('Formspree Error:', error));
+
+            // Save to Local Storage (Simulated Database for Admin use)
+            const newBooking = { id: Date.now(), name, email, date, service, message };
+            let bookings = JSON.parse(localStorage.getItem('jsFashionBookings')) || [];
+            bookings.unshift(newBooking); // Add to top
+            localStorage.setItem('jsFashionBookings', JSON.stringify(bookings));
+
+            // Format WhatsApp Message
+            const whatsappNumber = "918618853831";
+            let whatsappMessage = `*New Booking Request - JS Fashion!*%0A%0A`;
+            whatsappMessage += `*Name:* ${name}%0A`;
+            whatsappMessage += `*Email:* ${email}%0A`;
+            whatsappMessage += `*Date:* ${date}%0A`;
+            whatsappMessage += `*Service:* ${service}%0A`;
+            if (message) {
+                whatsappMessage += `*Notes:* ${message}`;
+            }
+
+            // Create WhatsApp Link
+            const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
+
+            // Close Modal & Reset Form
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+            bookingForm.reset();
+            
+            // Show Success Toast and Redirect to WhatsApp
+            toast.classList.add('active');
+            setTimeout(() => {
+                toast.classList.remove('active');
+                window.open(whatsappUrl, '_blank');
+            }, 1500);
+        });
+
+        // 5. Gallery Filter & Show More Logic
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+        const showMoreContainer = document.getElementById('showMoreContainer');
+        const showMoreBtn = document.getElementById('showMoreBtn');
+        
+        let isShowingAll = false;
+        let currentFilter = 'all';
+
+        function updateGallery() {
+            let visibleCount = 0;
+            let totalMatching = 0;
+
+            galleryItems.forEach(item => {
+                const matchesFilter = (currentFilter === 'all' || item.getAttribute('data-category') === currentFilter);
+                
+                if (matchesFilter) {
+                    totalMatching++;
+                    if (isShowingAll || visibleCount < 3) {
+                        item.style.display = 'block';
+                        setTimeout(() => { item.style.opacity = '1'; item.style.transform = 'scale(1)'; }, 50);
+                        visibleCount++;
+                    } else {
+                        item.style.opacity = '0';
+                        item.style.transform = 'scale(0.8)';
+                        setTimeout(() => { item.style.display = 'none'; }, 300);
+                    }
+                } else {
+                    item.style.opacity = '0';
+                    item.style.transform = 'scale(0.8)';
+                    setTimeout(() => { item.style.display = 'none'; }, 300);
+                }
+            });
+
+            // Toggle Show More Container
+            if (totalMatching > 3 && !isShowingAll) {
+                setTimeout(() => { showMoreContainer.style.display = 'block'; }, 300);
+            } else {
+                showMoreContainer.style.display = 'none';
+            }
+        }
+
+        // Initialize state
+        updateGallery();
+
+        // Handle Filter Clicks
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                currentFilter = btn.getAttribute('data-filter');
+                isShowingAll = false; // Reset to 3 items when switching filters
+                updateGallery();
+            });
+        });
+
+        // Handle Show More Click
+        if (showMoreBtn) {
+            showMoreBtn.addEventListener('click', () => {
+                isShowingAll = true;
+                updateGallery();
+            });
+        }
+
+        // 6. Complete Admin System Logic
+        const floatingAdminBtn = document.getElementById('floatingAdminBtn');
+        const adminLoginModal = document.getElementById('adminLoginModal');
+        const adminDashboardModal = document.getElementById('adminDashboardModal');
+        const openAdminLoginBtn = document.getElementById('openAdminLogin');
+
+        // Initialize default credentials if they don't exist yet
+        if (!localStorage.getItem('jsFashionAdminUser')) {
+            localStorage.setItem('jsFashionAdminUser', 'jeevitha');
+            localStorage.setItem('jsFashionAdminPass', 'password123');
+        }
+
+        // Check if session exists on load
+        if(sessionStorage.getItem('jsFashionAdmin') === 'true') {
+            floatingAdminBtn.style.display = 'block';
+        }
+
+        // Open Login Modal silently via footer
+        if(openAdminLoginBtn) {
+            openAdminLoginBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                if(sessionStorage.getItem('jsFashionAdmin') === 'true') {
+                    adminDashboardModal.classList.add('active'); 
+                    loadDashboardBookings();
+                } else {
+                    document.getElementById('adminLoginForm').reset();
+                    document.getElementById('adminLoginError').style.display = 'none';
+                    adminLoginModal.classList.add('active');
+                }
+            });
+        }
+
+        // Close functions
+        document.getElementById('closeAdminLogin').addEventListener('click', () => adminLoginModal.classList.remove('active'));
+        document.getElementById('closeAdminDashboard').addEventListener('click', () => adminDashboardModal.classList.remove('active'));
+
+        // Admin Auth Flow
+        document.getElementById('adminLoginForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const user = document.getElementById('adminUsername').value;
+            const pass = document.getElementById('adminPassword').value;
+            const errorMsg = document.getElementById('adminLoginError');
+            const submitBtn = document.getElementById('adminSubmitBtn');
+
+            submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Authenticating...';
+
+            setTimeout(() => {
+                const storedUser = localStorage.getItem('jsFashionAdminUser');
+                const storedPass = localStorage.getItem('jsFashionAdminPass');
+                
+                if ((user === storedUser || user.toLowerCase() === storedUser) && pass === storedPass) {
+                    errorMsg.style.display = 'none';
+                    sessionStorage.setItem('jsFashionAdmin', 'true');
+                    
+                    adminLoginModal.classList.remove('active');
+                    floatingAdminBtn.style.display = 'block';
+                    
+                    // Shake animation for the new button
+                    setTimeout(() => {
+                        floatingAdminBtn.style.transform = 'translateY(-10px)';
+                        setTimeout(() => floatingAdminBtn.style.transform = 'translateY(0)', 150);
+                        setTimeout(() => floatingAdminBtn.style.transform = 'translateY(-5px)', 300);
+                        setTimeout(() => floatingAdminBtn.style.transform = 'translateY(0)', 450);
+                    }, 500);
+
+                } else {
+                    errorMsg.style.display = 'block';
+                }
+                submitBtn.innerHTML = 'Secure Login';
+            }, 600);
+        });
+
+        // Open Dashboard
+        floatingAdminBtn.addEventListener('click', () => {
+            adminDashboardModal.classList.add('active');
+            loadDashboardBookings();
+        });
+
+        // Logout
+        document.getElementById('adminLogoutBtn').addEventListener('click', () => {
+            sessionStorage.removeItem('jsFashionAdmin');
+            adminDashboardModal.classList.remove('active');
+            floatingAdminBtn.style.display = 'none';
+        });
+
+        // Render Bookings inside Modal
+        function loadDashboardBookings() {
+            const tableBody = document.getElementById('dashboardTableBody');
+            const emptyState = document.getElementById('dashboardEmpty');
+            const table = adminDashboardModal.querySelector('table');
+            
+            const bookings = JSON.parse(localStorage.getItem('jsFashionBookings')) || [];
+            
+            if (bookings.length === 0) {
+                emptyState.style.display = 'block';
+                table.style.display = 'none';
+                tableBody.innerHTML = '';
+                return;
+            }
+
+            emptyState.style.display = 'none';
+            table.style.display = 'table';
+            tableBody.innerHTML = '';
+
+            bookings.forEach(booking => {
+                const tr = document.createElement('tr');
+                tr.innerHTML = `
+                    <td style="padding: 1rem; border-bottom: 1px solid #EAEAEA;"><strong>${booking.date}</strong></td>
+                    <td style="padding: 1rem; border-bottom: 1px solid #EAEAEA;">
+                        ${booking.name}<br>
+                        <a href="mailto:${booking.email}" style="color: var(--secondary-color); font-size: 0.9rem;">${booking.email}</a>
+                    </td>
+                    <td style="padding: 1rem; border-bottom: 1px solid #EAEAEA;">
+                        <span style="background: rgba(212,175,55,0.15); color: var(--primary-color); padding: 4px 10px; border-radius: 50px; font-size:0.8rem; font-weight:600;">
+                            ${booking.service.toUpperCase()}
+                        </span>
+                    </td>
+                    <td style="padding: 1rem; border-bottom: 1px solid #EAEAEA; font-size: 0.9rem; color: var(--text-light);">${booking.message || '<em>No notes</em>'}</td>
+                `;
+                tableBody.appendChild(tr);
+            });
+        }
+
+        // Settings Logic
+        const toggleSettingsBtn = document.getElementById('toggleSettingsBtn');
+        const adminSettingsPanel = document.getElementById('adminSettingsPanel');
+        const adminSettingsForm = document.getElementById('adminSettingsForm');
+        
+        if (toggleSettingsBtn) {
+            toggleSettingsBtn.addEventListener('click', () => {
+                const currentDisplay = adminSettingsPanel.style.display;
+                if (currentDisplay === 'none' || currentDisplay === '') {
+                    adminSettingsPanel.style.display = 'block';
+                    document.getElementById('newAdminUsername').value = localStorage.getItem('jsFashionAdminUser');
+                    document.getElementById('newAdminPassword').value = localStorage.getItem('jsFashionAdminPass');
+                } else {
+                    adminSettingsPanel.style.display = 'none';
+                }
+            });
+        }
+
+        if (adminSettingsForm) {
+            adminSettingsForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const newUser = document.getElementById('newAdminUsername').value;
+                const newPass = document.getElementById('newAdminPassword').value;
+                
+                localStorage.setItem('jsFashionAdminUser', newUser);
+                localStorage.setItem('jsFashionAdminPass', newPass);
+                
+                const successMsg = document.getElementById('settingsSuccessMsg');
+                successMsg.style.display = 'block';
+                setTimeout(() => {
+                    successMsg.style.display = 'none';
+                    adminSettingsPanel.style.display = 'none';
+                }, 1500);
+            });
+        }
+    </script>
+</body>
+</html>
